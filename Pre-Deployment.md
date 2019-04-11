@@ -1,6 +1,6 @@
 # Preparation
 Prior to deploying this system, you must ensure that the entire system is initialized. In the steps (Preparing the Drone)[] and (Preparing the Jetyak)[] you will boot up the system and check that the system is running properly.
-## Preparing the Drone (Non-technical)
+## Preparing the Drone
 The drone must be prepared by turning on the full system and connecting to a wireless network.
 1. Insert a TD47 or TD48 Intelligent battery into the battery compartment on the underside of the drone. The battery is keyed and will only fit in in one orientation.
 2. Press the circular button on the battery twice, holding on the second press until you hear a chirp and the light above the battery flashes once.
@@ -22,7 +22,7 @@ The drone must be prepared by turning on the full system and connecting to a wir
 15. Flip the switch labeled _AUTOPILOT_ on the UAV controller.
 16. You should receive a message saying _Flight Control Obtained_
   * If this fails, open an issue on this repository.
-## Preparing the Jetyak (Non-technical)
+## Preparing the Jetyak
 1. Place the jetyak in the water.
 2. Press the power button on the inside of the jetyak, underneath the joystick on the starboard side.
 3. Flip the switch marked _POWER_.
@@ -34,8 +34,8 @@ The drone must be prepared by turning on the full system and connecting to a wir
 9. Hold the boat in place and throttle up using the left joystick then throttle down.
   * If the boat did not throttle up, open an issue on this repository.
 # Configuration
-In this section, you will set parameters that are used by the system for control and position estimation. In (Positioning and Setup)[] you will setup the relative placement of the UAV on the ASV and initialize controller parameters. In (Camera Calibration), you will calibrate the camera to accurately register tag positions. In (Communications)[], you will ensure that all parts of the system are communicating with one another.
-## Positioning and Setup (Non-technical)
+In this section, you will set parameters that are used by the system for control and position estimation. In [Positioning and Setup]() you will setup the relative placement of the UAV on the ASV and initialize controller parameters. In (Camera Calibration), you will calibrate the camera to accurately register tag positions. In (Communications)[], you will ensure that all parts of the system are communicating with one another.
+## Positioning and Setup
 1. Follow steps 1-7 of (Preparing the Drone)[] to start the drone and computer.
 2. Using a second computer, connect over ssh to the UAV's computer.
 3. Disconnect the drone computer from the USB keyboard, USB mouse, and monitor.
@@ -43,5 +43,5 @@ In this section, you will set parameters that are used by the system for control
 5. Run `rostopic echo /jetyak_uav_vision/filtered_tag`
 6. Open jetyak_uav/jetyak_uav_utils/cfg/behaviors.yaml in a text editor.
 7. Modify the 
-## Camera Calibration (Technical)
-## Communications (Non-technical)
+## Camera Calibration
+## Communications
