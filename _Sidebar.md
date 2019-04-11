@@ -3,7 +3,7 @@
 * [Technical Overview](General-Information#technical-overview)
 * [Use Cases](General-Information#use-cases)
 ## [Pre-Deployment](Pre-Deployment)
-* [Physical Setup](Pre-Deployment#physical-setup)
+* [Preparation](Pre-Deployment#preparation)
   * [Preparing the Drone](Pre-Deployment#preparing-the-drone)
   * [Preparing the Jetyak](Pre-Deployment#preparing-the-jetyak)
 * [Configuration](Pre-Deployment#configuration)
