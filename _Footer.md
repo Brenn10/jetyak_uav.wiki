@@ -1,1 +1,1 @@
-Copyright 2018 Brennan Cain (Unmanned Systems and Robotics Lab, University of South Carolina, USA)
+Copyright 2019 Brennan Cain (Unmanned Systems and Robotics Lab, University of South Carolina, USA)
