@@ -1,5 +1,5 @@
 # Preparation
-Prior to deploying this system, you must ensure that the entire system is initialized. In the steps (Preparing the Drone)[] and (Preparing the Jetyak)[] you will boot up the system and check that the system is running properly.
+Prior to deploying this system, you must ensure that the entire system is initialized. In the steps [Preparing the Drone] and [Preparing the Jetyak] you will boot up the system and check that the system is running properly.
 ## Preparing the Drone
 The drone must be prepared by turning on the full system and connecting to a wireless network.
 1. Insert a TD47 or TD48 Intelligent battery into the battery compartment on the underside of the drone. The battery is keyed and will only fit in in one orientation.
@@ -44,4 +44,16 @@ In this section, you will set parameters that are used by the system for control
 6. Open jetyak_uav/jetyak_uav_utils/cfg/behaviors.yaml in a text editor.
 7. Modify the 
 ## Camera Calibration
-## Communications
+You will use an external tool to complete this task.
+1. Print a checkerboard pattern from [here](http://wiki.ros.org/camera_calibration/Tutorials/MonocularCalibration?action=AttachFile&do=view&target=check-108.pdf) on a sheet of paper.
+2. Measure the square side length in millimeters using a caliper or ruler.
+3. Start the camera using the steps in [Preparing the Drone](Pre-Deployment#preparing-the-drone)
+4. Execute `rosrun camera_calibration cameracalibrator.py --size 8x6 --square <SQUARE_SIZE> image:=/jetyak_uav_vision/dji_camera/image_raw camera:=/jetyak_uav_vision/dji_camera/camera_info`, replacing <SQUARE_SIZE> with the side length.
+5. Move the checkerboard around in the frame of the camera until the Calibrate button lights.
+  * X: Have you moved the checkerboard to the far right and left and gone up and down the sides?
+  * Y: Have you moved the checkerboard to the top and bottom and gone across the top and bottom?
+  * Size: Have you moved the checkerboard close to the camera and far away?
+6. When done, click the calibrate button and wait until the save button lights up.
+7. Click save and name the file in a way that you will recognize it.
+8. In `jetyak_uav_utils/cfg/dji_gimbal_cam` replace the current calibration file with your new file.
+9. You are done, you may now restart the `visionAndSDKM.launch`
