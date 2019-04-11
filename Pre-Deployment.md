@@ -57,3 +57,13 @@ You will use an external tool to complete this task.
 7. Click save and name the file in a way that you will recognize it.
 8. In `jetyak_uav_utils/cfg/dji_gimbal_cam` replace the current calibration file with your new file.
 9. You are done, you may now restart the `visionAndSDKM.launch`
+
+## Communications
+1. Plug in the Wifi router.
+2. Plug the radio into the USB port on the back to the router.
+3. Turn on the router.
+4. Connect the UAV over Wifi to the router.
+5. Connect a second machine to the router.
+6. Run `ssh ubuntu@192.168.1.125` from the second computer on a new terminal.
+7. Enter password `ubuntu`.
+8. The machines are now connected over wifi and the boat-uav radio connection is established.
