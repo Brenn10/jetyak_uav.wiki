@@ -1,5 +1,5 @@
 # Preparation
-Prior to deploying this system, you must ensure that the entire system is initialized. In the steps [Preparing the Drone] and [Preparing the Jetyak] you will boot up the system and check that the system is running properly.
+Prior to deploying this system, you must ensure that the entire system is initialized. In the steps [Preparing the Drone](Preparation#preparing-the-drone) and [Preparing the Jetyak](Preparation#preparing-the-jetyak) you will boot up the system and check that the system is running properly.
 ## Preparing the Drone
 The drone must be prepared by turning on the full system and connecting to a wireless network.
 1. Insert a TD47 or TD48 Intelligent battery into the battery compartment on the underside of the drone. The battery is keyed and will only fit in in one orientation.
